@@ -12,7 +12,7 @@ technologies:
   - CSS
   - JavaScript
 
-github: "https://github.com/SmartSparkCoding/Tristan-Knight-s-Business-Site/"
+github: "https://github.com/JacobNavaratne/Tristan-Knight-s-Business-Site/"
 live: "https://photography.knightuk.com/"
 image: "/images/projects/tristan-knight-photography/hero.png"
 screenshots: []

@@ -18,9 +18,9 @@ technologies:
   - Last.FM Intergrations
   - Debugging with Agents
 
-github: "https://github.com/SmartSparkCoding/zonic"
+github: "https://github.com/JacobNavaratne/zonic"
 live: "https://zonic.navaratne.uk/"
-image: "https://github.com/SmartSparkCoding/zonic/raw/init/docs/logo.png"
+image: "https://github.com/JacobNavaratne/zonic/raw/init/docs/logo.png"
 screenshots: []
 role: "Solo Developer with Agents"
 ---

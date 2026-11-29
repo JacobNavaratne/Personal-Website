@@ -15,7 +15,7 @@ technologies:
   - CSS
   - JavaScript
 
-github: "https://github.com/smartsparkcoding/braggingrights"
+github: "https://github.com/JacobNavaratne/braggingrights"
 live: "https://braggingrights.mini-jacob.hackclub.app"
 image: "/images/projects/bragging-rights/hero.png"
 screenshots: []
