@@ -15,7 +15,7 @@ technologies:
   - Zite (Original)
   - OpenCode
 
-github: "https://github.com/smartsparkcoding/ashteccrewhub"
+github: "https://github.com/JacobNavaratne/ashteccrewhub"
 live: "https://ashtec.dino.icu/"
 image: "/images/projects/atcms/hero.png"
 screenshots: []

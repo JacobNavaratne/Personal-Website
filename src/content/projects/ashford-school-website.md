@@ -16,7 +16,7 @@ technologies:
   - JavaScript
   - Hack Club Bank API
 
-github: "https://github.com/SmartSparkCoding/hackclubclubwebsite"
+github: "https://github.com/JacobNavaratne/hackclubclubwebsite"
 live: "https://as.dino.icu/"
 image: "/images/projects/ashford-school-website/hero.png"
 screenshots: []

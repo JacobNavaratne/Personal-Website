@@ -14,7 +14,7 @@ technologies:
   - CSS
   - Markdown
 
-github: "https://github.com/SmartSparkCoding/Personal-Website"
+github: "https://github.com/JacobNavaratne/Personal-Website"
 live: "https://jacob.navaratne.uk"
 image: "/images/projects/no-image.png"
 screenshots: []
