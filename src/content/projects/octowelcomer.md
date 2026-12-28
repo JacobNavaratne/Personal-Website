@@ -1,6 +1,6 @@
 ---
-title: "OctoWelcomer"
-description: "obviously, i made a slack bot! i normally use python for this, so using typescript was initally daunting, but i got the hang of it (kinda, i think?)! i had to look at the docs a lot to learn the very very very basics of block kit and triggering events! (fyi: the hackatime of OctoWelcomer is my coding on Hackatime, and Octo-welcomer is my lapse recording, which actually only credited 3 mins and I only recorded the time for the art!!)"
+title: "Octo Welcomer"
+description: "obviously, i made a slack bot! i normally use python for this, so using typescript was initally daunting, but i got the hang of it (kinda, i think?)!"
 year: 2026
 startDate: "2026-12-24"
 status: "Completed"

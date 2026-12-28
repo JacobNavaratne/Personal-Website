@@ -1,5 +1,5 @@
 ---
-title: "555-led-chaser"
+title: "555 LED Chaser"
 description: "I did this for the Blueprint YSWS at Hack Club. Thanks to @Rohan for all the help."
 year: 2026
 startDate: "2026-03-04"

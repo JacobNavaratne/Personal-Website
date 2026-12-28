@@ -1,5 +1,5 @@
 ---
-title: "Jacob-s-NFC-Card"
+title: "Jacob's NFC Card"
 description: "A simple NFC Business card to have my website on."
 year: 2026
 startDate: "2026-07-06"

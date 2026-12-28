@@ -1,5 +1,5 @@
 ---
-title: "digital-fridge-magnet"
+title: "Digital Fridge Magnet"
 description: "Prompt from the Flavortown Chefs: I once had a chef tell me about a digital fridge magnet that randomizes daily motivational kitchen puns."
 year: 2026
 startDate: "2026-03-12"

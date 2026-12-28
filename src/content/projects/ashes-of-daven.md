@@ -1,6 +1,6 @@
 ---
-title: "Ashes-of-DAVEN"
-description: "There are other Havens. The main Daven (good daven) represents Haven London. The other Havens are Evil Davens, because they are evil. So to make the world less evil, you BURN the evil davens. Use the arrow keys to get your practice in! The other havens try to bounce back!"
+title: "Ashes of Daven"
+description: "There are other Havens. The main Daven (good daven) represents Haven London. The other Havens are Evil Davens, because they are evil. So to make the world less evil, you BURN the evil davens. Use the arrow keys to get your practice in!"
 year: 2026
 startDate: "2026-12-09"
 status: "Completed"

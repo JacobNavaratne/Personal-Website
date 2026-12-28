@@ -1,5 +1,5 @@
 ---
-title: "robo-roast-cafe"
+title: "Robo Roast Cafe"
 description: "A python app that is a robot barista to help me practice my python skills!"
 year: 2026
 startDate: "2026-10-14"

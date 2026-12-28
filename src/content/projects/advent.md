@@ -1,6 +1,6 @@
 ---
-title: "advent"
-description: "I have created 3 christmas ornaments! They are 2mm thick! The first is a snowflake, designed using lots of elipses'! The second is a star and the third is a christmas tree. The star and the snowflake have encasing circles, but the christmas tree doesnt! They all have holes at the top for string! I found it easy to follow the guide, there were a couple issues I found, but they were quickly resolved inside of slack :yay: ! It was hard to do the other 2 on my own, but I struggled through, and they didn't turn out too bad!"
+title: "Advent Ornaments"
+description: "I have created 3 christmas ornaments! They are 2mm thick! The first is a snowflake, designed using lots of elipses'! The second is a star and the third is a christmas tree."
 year: 2026
 startDate: "2026-12-28"
 status: "Completed"

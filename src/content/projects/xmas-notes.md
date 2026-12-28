@@ -1,5 +1,5 @@
 ---
-title: "Christmas Notes"
+title: "Xmas Notes"
 description: "This is a bot for sending optionally anonymous christmas notes, checked by humans and delivered at the recipient's midnight, 25 December, their local time. It has many many bonus features!"
 year: 2026
 startDate: "2026-12-09"
@@ -15,7 +15,7 @@ technologies:
 
 github: "https://github.com/JacobNavaratne/xmas-notes"
 live: "https://xmas.dino.icu/"
-image: "/images/projects/christmas-notes/hero.png"
+image: "/images/projects/xmas-notes/hero.png"
 screenshots: []
 role: "Solo Developer"
 ---
