@@ -15,7 +15,9 @@ const sortedProjects = projects.sort((a, b) => {
 	const yearA = a.data.year ?? 0;
 	const yearB = b.data.year ?? 0;
 
-	return yearB - yearA;
+	if (yearA !== yearB) return yearB - yearA;
+
+	return b.data.startDate.getTime() - a.data.startDate.getTime();
 });
 ---
 
@@ -114,9 +116,9 @@ const sortedProjects = projects.sort((a, b) => {
 												href={project.data.github}
 												target="_blank"
 												rel="noopener noreferrer"
-												aria-label={`View ${project.data.title} on GitHub`}
+												aria-label={`View ${project.data.title} source`}
 											>
-												GitHub
+												{project.data.github.includes('github.com') ? 'GitHub' : 'Source'}
 												<span>↗</span>
 											</a>
 										)}
@@ -129,6 +131,18 @@ const sortedProjects = projects.sort((a, b) => {
 												aria-label={`Visit ${project.data.title} live site`}
 											>
 												Live site
+												<span>↗</span>
+											</a>
+										)}
+
+										{project.data.otherLink && (
+											<a
+												href={project.data.otherLink}
+												target="_blank"
+												rel="noopener noreferrer"
+												aria-label={`Visit ${project.data.title} ${project.data.otherLinkLabel ?? 'link'}`}
+											>
+												{project.data.otherLinkLabel ?? 'Other link'}
 												<span>↗</span>
 											</a>
 										)}

@@ -30,6 +30,7 @@ const projects = defineCollection({
     github: z.string().url().optional(),
     live: z.string().url().optional(),
     otherLink: z.string().url().optional(),
+    otherLinkLabel: z.string().optional(),
 
     image: z.string().optional(),
     screenshots: z.array(z.string()).default([]),

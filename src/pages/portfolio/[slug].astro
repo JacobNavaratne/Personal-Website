@@ -51,7 +51,7 @@ const { Content } = await render(project);
 							rel="noopener noreferrer"
 							class="button button-primary"
 						>
-							View on GitHub
+							{project.data.github.includes('github.com') ? 'View on GitHub' : 'View source'}
 							<span>↗</span>
 						</a>
 					)}
@@ -64,6 +64,18 @@ const { Content } = await render(project);
 							class="button button-secondary"
 						>
 							Visit live site
+							<span>↗</span>
+						</a>
+					)}
+
+					{project.data.otherLink && (
+						<a
+							href={project.data.otherLink}
+							target="_blank"
+							rel="noopener noreferrer"
+							class="button button-secondary"
+						>
+							{project.data.otherLinkLabel ?? 'Other link'}
 							<span>↗</span>
 						</a>
 					)}
@@ -100,14 +112,16 @@ const { Content } = await render(project);
 							</div>
 						</div>
 
-						<div class="sidebar-section">
-							<h3>My role</h3>
-							<p>{project.data.role}</p>
-						</div>
+						{project.data.role && (
+							<div class="sidebar-section">
+								<h3>My role</h3>
+								<p>{project.data.role}</p>
+							</div>
+						)}
 
 						<div class="sidebar-section">
 							<h3>Started</h3>
-							<p>{project.data.startDate}</p>
+							<p>{project.data.startDate.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</p>
 						</div>
 
 						<div class="sidebar-section">
@@ -115,15 +129,19 @@ const { Content } = await render(project);
 							<p>{project.data.status}</p>
 						</div>
 
-						<div class="sidebar-section">
-							<h3>Challenges</h3>
-							<p>{project.data.challenges}</p>
-						</div>
+						{project.data.challenges && (
+							<div class="sidebar-section">
+								<h3>Challenges</h3>
+								<p>{project.data.challenges}</p>
+							</div>
+						)}
 
-						<div class="sidebar-section">
-							<h3>What I learnt</h3>
-							<p>{project.data.learned}</p>
-						</div>
+						{project.data.learned && (
+							<div class="sidebar-section">
+								<h3>What I learnt</h3>
+								<p>{project.data.learned}</p>
+							</div>
+						)}
 					</aside>
 				</div>
 			</div>
