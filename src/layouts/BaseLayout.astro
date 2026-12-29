@@ -23,6 +23,8 @@ const {
 		<meta name="description" content={description} />
 		<link rel="canonical" href={Astro.url} />
 		<meta name="theme-color" content="#0a0a0a" />
+		<link rel="preconnect" href="https://translate.google.com" />
+		<script is:inline src="/translate.js" defer></script>
 		<slot name="head" />
 	</head>
 
