@@ -95,20 +95,3 @@ p {
     width: min(100% - 32px, var(--max-width));
   }
 }
-
-#google_translate_element,
-iframe.goog-te-banner-frame,
-.goog-te-banner-frame,
-#goog-gt-tt,
-.goog-te-balloon-frame {
-  display: none !important;
-}
-
-body {
-  top: 0 !important;
-}
-
-.goog-text-highlight {
-  background: transparent !important;
-  box-shadow: none !important;
-}
